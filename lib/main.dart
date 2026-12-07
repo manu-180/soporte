@@ -114,7 +114,7 @@ class SupportScreen extends StatelessWidget {
         ),
         SizedBox(height: 10),
         _buildContactItem(Icons.email, "Correo:", "manunv97@gmail.com"),
-        _buildContactItem(Icons.phone, "Teléfono:", "+54 11 3427 2488"),
+        _buildContactItem(Icons.phone, "Teléfono:", "+1 424 447 5253"),
         _buildContactItem(Icons.language, "Sitio web:", "https://assistify.com"),
       ],
     );
